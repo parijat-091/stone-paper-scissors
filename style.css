@@ -1,0 +1,56 @@
+body {
+    background-color: pink;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+.score {
+    text-align: center;
+}
+#player-score, #computer-score {
+    font-size: 2em;
+    font-weight: bold;
+}
+.result-message {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    min-height: 1.4em;
+}
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.choice-btn {
+    font-size: 3em;
+    padding: 10px;
+    border: none;
+    background: yellow;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+.choice-btn:hover {
+    background-color: #d0d0d0;
+}
